@@ -101,4 +101,5 @@ guides, directed and tested by a person.
 
 ## License
 
-Code is MIT. The default asset pack and the font are CC0.
+Code is [MIT](LICENSE). The default asset pack and the font are CC0. The image holds the license
+of the Go language, which is part of the program, in `/licenses`.
