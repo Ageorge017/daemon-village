@@ -1,0 +1,12 @@
+{
+  "staleAfterSeconds": 180,
+  "thresholds": { "busyCPUPercent": 5, "busyNetKBps": 500, "heavyMemoryPercent": 85, "crashLoopRestarts": 3 },
+  "kiosk": { "dimFrom": "22:00", "dimTo": "07:00", "dimPercent": 25 },
+  "daylight": { "sunrise": "07:00", "sunset": "19:00" },
+  "villagers": {
+    "sabnzbd": { "character": "puppy", "home": "post-office", "memoryBudgetMB": 1024 },
+    "jellyfin": { "character": "projectionist", "home": "cinema" },
+    "frigate": { "character": "owl", "home": "watchtower", "ignoreExitCodes": [137] },
+    "my-server/beszel-agent": { "character": "assistant" }
+  }
+}

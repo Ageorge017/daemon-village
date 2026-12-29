@@ -1,0 +1,123 @@
+{
+  "errands": {
+    "order": {
+      "on": "download.grabbed",
+      "actor": "media-manager",
+      "needs": ["downloader"],
+      "optional": ["tunnel"],
+      "steps": [
+        { "do": "take", "who": "media-manager", "item": "order" },
+        { "do": "walk", "who": "media-manager", "to": "downloader" },
+        { "do": "give", "who": "media-manager", "to": "downloader" },
+        { "do": "run", "who": "downloader", "to": "tunnel", "else": "away" },
+        { "do": "hide", "who": "downloader" },
+        { "do": "wait", "who": "downloader", "seconds": 3 },
+        { "do": "show", "who": "downloader" }
+      ],
+      "phrases": [
+        "{media-manager} handed {downloader} an order for {item}.",
+        "{downloader} raced off to fetch {item} for {media-manager}."
+      ]
+    },
+    "delivery": {
+      "on": "import.completed",
+      "actor": "media-manager",
+      "needs": ["storage"],
+      "optional": ["downloader", "tunnel"],
+      "steps": [
+        { "do": "run", "who": "downloader", "to": "tunnel", "else": "away" },
+        { "do": "hide", "who": "downloader" },
+        { "do": "wait", "who": "downloader", "seconds": 1 },
+        { "do": "show", "who": "downloader" },
+        { "do": "take", "who": "downloader", "item": "parcel" },
+        { "do": "run", "who": "downloader", "to": "media-manager" },
+        { "do": "give", "who": "downloader", "to": "media-manager" },
+        { "do": "take", "who": "media-manager", "item": "parcel" },
+        { "do": "walk", "who": "media-manager", "to": "storage" },
+        { "do": "give", "who": "media-manager", "to": "storage" }
+      ],
+      "phrases": [
+        "{media-manager} carried {item} to {storage}.",
+        "{media-manager} found a place for {item} in {storage}."
+      ]
+    },
+    "empty-handed": {
+      "on": "download.failed",
+      "actor": "downloader",
+      "optional": ["media-manager", "tunnel"],
+      "steps": [
+        { "do": "run", "who": "downloader", "to": "tunnel", "else": "away" },
+        { "do": "hide", "who": "downloader" },
+        { "do": "wait", "who": "downloader", "seconds": 1 },
+        { "do": "show", "who": "downloader" },
+        { "do": "walk", "who": "downloader", "to": "media-manager", "else": "home" },
+        { "do": "emote", "who": "downloader", "item": "nothing" },
+        { "do": "emote", "who": "media-manager", "item": "question" }
+      ],
+      "phrases": [
+        "{downloader} came back without {item}.",
+        "{downloader} searched everywhere, but {item} was nowhere to be found."
+      ]
+    },
+    "granted-wish": {
+      "on": "request.approved",
+      "actor": "requester",
+      "needs": ["media-manager"],
+      "steps": [
+        { "do": "take", "who": "requester", "item": "wish" },
+        { "do": "walk", "who": "requester", "to": "media-manager" },
+        { "do": "give", "who": "requester", "to": "media-manager" }
+      ],
+      "phrases": [
+        "{requester} brought {media-manager} a wish for {item}.",
+        "{media-manager} got a new wish from {requester}: {item}."
+      ]
+    },
+    "premiere": {
+      "on": "media.available",
+      "actor": "player",
+      "needs": ["storage"],
+      "steps": [
+        { "do": "walk", "who": "player", "to": "storage" },
+        { "do": "take", "who": "player", "item": "reel" },
+        { "do": "run", "who": "player", "to": "home" },
+        { "do": "emote", "who": "player", "item": "reel" }
+      ],
+      "phrases": [
+        "{player} fetched {item} from {storage}. The show can begin!",
+        "Now showing at the house of {player}: {item}."
+      ]
+    },
+    "dropped": {
+      "on": "import.failed",
+      "actor": "media-manager",
+      "optional": ["storage"],
+      "steps": [
+        { "do": "take", "who": "media-manager", "item": "parcel" },
+        { "do": "walk", "who": "media-manager", "to": "storage", "else": "home" },
+        { "do": "drop", "who": "media-manager" },
+        { "do": "emote", "who": "media-manager", "item": "question" }
+      ],
+      "phrases": [
+        "{media-manager} dropped {item} and needs a hand.",
+        "{media-manager} has no idea where {item} belongs."
+      ]
+    }
+  },
+  "fallbacks": {
+    "request.created": { "item": "wish", "phrases": ["Somebody asked {actor} for {item}."] },
+    "request.approved": { "item": "wish", "phrases": ["{actor} granted a wish: {item}."] },
+    "request.declined": { "item": "nothing", "phrases": ["{actor} shook their head at the wish for {item}."] },
+    "request.failed": { "item": "question", "phrases": ["{actor} could not pass on the wish for {item}."] },
+    "search.started": { "item": "question", "phrases": ["{actor} started looking for {item}."] },
+    "download.grabbed": { "item": "order", "phrases": ["{actor} sent for {item}."] },
+    "download.completed": { "item": "parcel", "phrases": ["{actor} got hold of {item}."] },
+    "download.failed": { "item": "nothing", "phrases": ["{actor} came back without {item}."] },
+    "import.completed": { "item": "parcel", "phrases": ["{actor} put {item} on the shelf."] },
+    "import.failed": { "item": "question", "phrases": ["{actor} does not know where {item} belongs."] },
+    "media.available": { "item": "reel", "phrases": ["{actor} announced that {item} is ready."] },
+    "playback.started": { "item": "reel", "phrases": ["{actor} dimmed the lights for {item}."] },
+    "playback.stopped": { "item": "reel", "phrases": ["The curtain fell after {item}, says {actor}."] },
+    "test": { "item": "hello", "phrases": ["{actor} waved hello. The messages arrive!"] }
+  }
+}

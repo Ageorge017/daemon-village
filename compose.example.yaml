@@ -1,0 +1,34 @@
+# Reads from Beszel. docs/beszel.md explains it.
+#
+#   Fill in .env, then: docker compose up -d
+services:
+  daemon-village:
+    image: ghcr.io/ageorge017/daemon-village:latest
+    # To build it yourself from a copy of the project, use this instead:
+    # build: .
+    command: ["--adapter", "beszel"]
+    # With a village.json, use this command and the volume below instead:
+    # command: ["--adapter", "beszel", "--config", "/config/village.json"]
+    # For webhooks from apps, add "--hooks", "0.0.0.0:8391" and the network of
+    # your apps below. Do not publish that port: docs/adapters.md
+    env_file: .env
+    volumes:
+      # - ./village.json:/config/village.json:ro
+      - village-data:/data # keeps the quest log and who lives where
+      # - /mnt/nas:/nas:ro # to measure a NAS yourself: docs/landmarks.md
+    ports:
+      # There is no login. Use 127.0.0.1:8390:8390 behind a proxy.
+      - "8390:8390"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+
+    # networks: [default, media]
+
+# networks:
+#   media:
+#     external: true
+
+volumes:
+  village-data:

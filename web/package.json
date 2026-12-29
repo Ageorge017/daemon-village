@@ -1,0 +1,14 @@
+{
+  "name": "daemon-village-web",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.ts src/gallery.ts --bundle --minify --target=es2017 --outdir=dist --log-level=warning && cp static/* dist/",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "typescript": "7.1.2"
+  }
+}

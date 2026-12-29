@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daemon Village</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="view">A village where each villager is a container.</canvas>
+  <div id="tag" hidden></div>
+  <div id="alert" role="status" hidden></div>
+  <div id="news" role="status" hidden></div>
+  <div id="tools" hidden>
+    <button id="open-log" title="Quest log (L)">Log</button>
+    <button id="zoom-out" title="Zoom out (-)" aria-label="Zoom out">-</button>
+    <button id="zoom-in" title="Zoom in (+)" aria-label="Zoom in">+</button>
+    <button id="zoom-fit" title="Show everything (0)">Fit</button>
+  </div>
+  <button id="open-curse" hidden>Cursed signpost</button>
+  <section id="sheet" class="window" role="dialog" aria-labelledby="sheet-title" hidden></section>
+  <section id="log" class="window" role="dialog" aria-labelledby="log-title" hidden></section>
+  <section id="curse" class="window" role="dialog" aria-labelledby="curse-title" hidden>
+    <h1 id="curse-title">A cursed signpost</h1>
+    <p>"Beware! No guard stands between this village and the heart of the machine."</p>
+    <p>Daemon Village is talking to the Docker socket directly. It only reads, but whoever broke into it could take over the whole machine. Mounting the socket read-only does not prevent that.</p>
+    <p>To lift the curse, put a small proxy in between that lets only reads through. The file docs/docker.md shows how, and compose.docker.example.yaml is ready to use.</p>
+    <button class="close" aria-label="Close">✕</button>
+  </section>
+</main>
+<div id="dev" hidden></div>
+<div id="shade"></div>
+<script src="main.js"></script>
+</body>
+</html>

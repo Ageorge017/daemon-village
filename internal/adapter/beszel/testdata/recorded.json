@@ -1,0 +1,629 @@
+{
+ "info": {
+  "v": "0.21.2"
+ },
+ "systems": [
+  {
+   "id": "system000000001",
+   "info": {
+    "cpu": 12.09,
+    "dp": 41.01,
+    "mp": 39.29,
+    "u": 1368115
+   },
+   "name": "host-1",
+   "status": "up",
+   "updated": "2026-01-01 12:00:00.000Z"
+  },
+  {
+   "id": "system000000002",
+   "info": {
+    "cpu": 0.83,
+    "dp": 54.81,
+    "mp": 25.73,
+    "u": 15006830
+   },
+   "name": "host-2",
+   "status": "up",
+   "updated": "2026-01-01 11:59:38.416Z"
+  }
+ ],
+ "system_details": [
+  {
+   "memory": 12772257792,
+   "system": "system000000001"
+  },
+  {
+   "memory": 3581620224,
+   "system": "system000000002"
+  }
+ ],
+ "containers": [
+  {
+   "cpu": 0.01,
+   "health": 0,
+   "id": "000000000001",
+   "image": "example/image-1:latest",
+   "memory": 217.7,
+   "name": "app-1",
+   "net": 181,
+   "status": "Up 2 weeks",
+   "system": "system000000001",
+   "updatable": true,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0.01,
+   "health": 0,
+   "id": "000000000002",
+   "image": "example/image-2:latest",
+   "memory": 16.59,
+   "name": "app-2",
+   "net": 0,
+   "status": "Up 5 days",
+   "system": "system000000001",
+   "updatable": true,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0.09,
+   "health": 2,
+   "id": "000000000003",
+   "image": "example/image-3:latest",
+   "memory": 100.64,
+   "name": "app-3",
+   "net": 213,
+   "status": "Up 2 weeks",
+   "system": "system000000001",
+   "updatable": false,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0.01,
+   "health": 0,
+   "id": "000000000004",
+   "image": "example/image-4:latest",
+   "memory": 13.79,
+   "name": "app-4",
+   "net": 0,
+   "status": "Up 5 months",
+   "system": "system000000002",
+   "updatable": false,
+   "updated": 1767268778416
+  },
+  {
+   "cpu": 0,
+   "health": 0,
+   "id": "000000000005",
+   "image": "example/image-5:latest",
+   "memory": 12.25,
+   "name": "app-5",
+   "net": 0,
+   "status": "Up 2 weeks",
+   "system": "system000000001",
+   "updatable": true,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0,
+   "health": 0,
+   "id": "000000000006",
+   "image": "example/image-6:latest",
+   "memory": 163.64,
+   "name": "app-6",
+   "net": 109,
+   "status": "Up 2 weeks",
+   "system": "system000000001",
+   "updatable": true,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0.6,
+   "health": 2,
+   "id": "000000000007",
+   "image": "example/image-7:latest",
+   "memory": 118.81,
+   "name": "app-7",
+   "net": 0,
+   "status": "Up 2 months",
+   "system": "system000000002",
+   "updatable": false,
+   "updated": 1767268778416
+  },
+  {
+   "cpu": 0,
+   "health": 0,
+   "id": "000000000008",
+   "image": "example/image-8:latest",
+   "memory": 8.21,
+   "name": "app-8",
+   "net": 3007,
+   "status": "Up 2 hours",
+   "system": "system000000001",
+   "updatable": false,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0.01,
+   "health": 2,
+   "id": "000000000009",
+   "image": "example/image-9:latest",
+   "memory": 302.55,
+   "name": "app-9",
+   "net": 0,
+   "status": "Up 2 weeks",
+   "system": "system000000001",
+   "updatable": true,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0.01,
+   "health": 0,
+   "id": "00000000000a",
+   "image": "example/image-4:latest",
+   "memory": 11.97,
+   "name": "app-4",
+   "net": 0,
+   "status": "Up an hour",
+   "system": "system000000001",
+   "updatable": false,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 11.6,
+   "health": 2,
+   "id": "00000000000b",
+   "image": "example/image-10:latest",
+   "memory": 1238.3,
+   "name": "app-10",
+   "net": 445542,
+   "status": "Up 3 hours",
+   "system": "system000000001",
+   "updatable": true,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0.01,
+   "health": 0,
+   "id": "00000000000c",
+   "image": "example/image-11:latest",
+   "memory": 135.91,
+   "name": "app-11",
+   "net": 19,
+   "status": "Up 2 weeks",
+   "system": "system000000001",
+   "updatable": true,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0.02,
+   "health": 0,
+   "id": "00000000000d",
+   "image": "example/image-12:latest",
+   "memory": 161.49,
+   "name": "app-12",
+   "net": 45,
+   "status": "Up 2 months",
+   "system": "system000000002",
+   "updatable": false,
+   "updated": 1767268778416
+  },
+  {
+   "cpu": 0.05,
+   "health": 0,
+   "id": "00000000000e",
+   "image": "example/image-13:latest",
+   "memory": 539.53,
+   "name": "app-13",
+   "net": 0,
+   "status": "Up 15 hours",
+   "system": "system000000001",
+   "updatable": true,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0,
+   "health": 0,
+   "id": "00000000000f",
+   "image": "example/image-14:latest",
+   "memory": 87.5,
+   "name": "app-14",
+   "net": 213,
+   "status": "Up 2 weeks",
+   "system": "system000000001",
+   "updatable": true,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0,
+   "health": 0,
+   "id": "000000000010",
+   "image": "example/image-15:latest",
+   "memory": 10.66,
+   "name": "app-15",
+   "net": 0,
+   "status": "Up 2 weeks",
+   "system": "system000000001",
+   "updatable": true,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0,
+   "health": 0,
+   "id": "000000000011",
+   "image": "example/image-16:latest",
+   "memory": 4.42,
+   "name": "app-16",
+   "net": 2395,
+   "status": "Up 2 weeks",
+   "system": "system000000001",
+   "updatable": true,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0.01,
+   "health": 0,
+   "id": "000000000012",
+   "image": "example/image-17:latest",
+   "memory": 20.01,
+   "name": "app-17",
+   "net": 5111,
+   "status": "Up 5 hours",
+   "system": "system000000001",
+   "updatable": false,
+   "updated": 1767268800000
+  },
+  {
+   "cpu": 0.01,
+   "health": 0,
+   "id": "000000000013",
+   "image": "example/image-18:latest",
+   "memory": 173.16,
+   "name": "app-18",
+   "net": 110,
+   "status": "Up 2 weeks",
+   "system": "system000000001",
+   "updatable": true,
+   "updated": 1767268800000
+  }
+ ],
+ "details": {
+  "000000000001": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2025-12-16T16:00:19.789338699Z",
+    "Status": "running"
+   }
+  },
+  "000000000002": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2025-12-26T17:13:27.067879463Z",
+    "Status": "running"
+   }
+  },
+  "000000000003": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "Health": {
+     "Status": "healthy"
+    },
+    "StartedAt": "2025-12-16T16:00:19.851102682Z",
+    "Status": "running"
+   }
+  },
+  "000000000004": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2025-07-11T19:28:03.568100033Z",
+    "Status": "running"
+   }
+  },
+  "000000000005": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2025-12-16T16:00:19.897335979Z",
+    "Status": "running"
+   }
+  },
+  "000000000006": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2025-12-16T16:00:19.906093691Z",
+    "Status": "running"
+   }
+  },
+  "000000000007": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "Health": {
+     "Status": "healthy"
+    },
+    "StartedAt": "2025-10-27T21:14:16.336243716Z",
+    "Status": "running"
+   }
+  },
+  "000000000008": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2026-01-01T09:40:34.108478196Z",
+    "Status": "running"
+   }
+  },
+  "000000000009": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "Health": {
+     "Status": "healthy"
+    },
+    "StartedAt": "2025-12-16T16:00:19.915514907Z",
+    "Status": "running"
+   }
+  },
+  "00000000000a": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2026-01-01T10:54:26.050343738Z",
+    "Status": "running"
+   }
+  },
+  "00000000000b": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "Health": {
+     "Status": "healthy"
+    },
+    "StartedAt": "2026-01-01T08:55:04.058264386Z",
+    "Status": "running"
+   }
+  },
+  "00000000000c": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2025-12-16T16:00:19.878331015Z",
+    "Status": "running"
+   }
+  },
+  "00000000000d": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2025-10-27T20:38:11.173616441Z",
+    "Status": "running"
+   }
+  },
+  "00000000000e": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2025-12-31T20:47:33.855274819Z",
+    "Status": "running"
+   }
+  },
+  "00000000000f": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2025-12-16T16:00:20.398163654Z",
+    "Status": "running"
+   }
+  },
+  "000000000010": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2025-12-16T16:00:19.900992507Z",
+    "Status": "running"
+   }
+  },
+  "000000000011": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2025-12-16T16:00:19.89139874Z",
+    "Status": "running"
+   }
+  },
+  "000000000012": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2026-01-01T07:16:51.072940496Z",
+    "Status": "running"
+   }
+  },
+  "000000000013": {
+   "HostConfig": {
+    "Memory": 0
+   },
+   "RestartCount": 0,
+   "State": {
+    "ExitCode": 0,
+    "StartedAt": "2025-12-16T16:00:19.796225764Z",
+    "Status": "running"
+   }
+  }
+ },
+ "system_stats": {
+  "system000000001": {
+   "1m": [
+    {
+     "created": "2026-01-01 12:00:00.000Z",
+     "stats": {
+      "cpu": 12.09,
+      "d": 97.87,
+      "dp": 41.01,
+      "du": 38.08,
+      "efs": {
+       "disk-1": {
+        "d": 1825.77,
+        "du": 1509.35
+       }
+      },
+      "m": 11.9,
+      "mp": 39.29,
+      "mu": 4.67
+     }
+    }
+   ],
+   "480m": [
+    {
+     "created": "2025-12-02 13:26:36.295Z",
+     "stats": {
+      "cpu": 11.78,
+      "d": 97.87,
+      "dp": 41.33,
+      "du": 38.38,
+      "m": 11.9,
+      "mp": 36.23,
+      "mu": 4.31
+     }
+    },
+    {
+     "created": "2025-12-02 21:26:36.295Z",
+     "stats": {
+      "cpu": 6.45,
+      "d": 97.87,
+      "dp": 41.33,
+      "du": 38.38,
+      "m": 11.9,
+      "mp": 36.38,
+      "mu": 4.33
+     }
+    },
+    {
+     "created": "2025-12-03 05:26:36.295Z",
+     "stats": {
+      "cpu": 5.94,
+      "d": 97.87,
+      "dp": 41.34,
+      "du": 38.39,
+      "m": 11.9,
+      "mp": 36.39,
+      "mu": 4.33
+     }
+    }
+   ]
+  },
+  "system000000002": {
+   "1m": [
+    {
+     "created": "2026-01-01 11:59:38.416Z",
+     "stats": {
+      "cpu": 0.83,
+      "d": 27.67,
+      "dp": 54.81,
+      "du": 14.38,
+      "m": 3.34,
+      "mp": 25.73,
+      "mu": 0.86
+     }
+    }
+   ],
+   "480m": [
+    {
+     "created": "2025-12-02 13:06:36.296Z",
+     "stats": {
+      "cpu": 0.72,
+      "d": 27.67,
+      "dp": 55.94,
+      "du": 14.68,
+      "m": 3.34,
+      "mp": 25.7,
+      "mu": 0.86
+     }
+    },
+    {
+     "created": "2025-12-02 21:06:36.296Z",
+     "stats": {
+      "cpu": 0.79,
+      "d": 27.67,
+      "dp": 55.99,
+      "du": 14.69,
+      "m": 3.34,
+      "mp": 25.29,
+      "mu": 0.84
+     }
+    },
+    {
+     "created": "2025-12-03 05:06:36.297Z",
+     "stats": {
+      "cpu": 0.77,
+      "d": 27.67,
+      "dp": 55.88,
+      "du": 14.67,
+      "m": 3.34,
+      "mp": 25.55,
+      "mu": 0.85
+     }
+    }
+   ]
+  }
+ }
+}

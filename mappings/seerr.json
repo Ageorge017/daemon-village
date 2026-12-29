@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "when": { "notification_type": "TEST_NOTIFICATION"},
+      "event": "test"
+    },
+    {
+      "when": { "notification_type": "MEDIA_PENDING"},
+      "event": "request.created",
+      "item": { "title": "subject", "kind": "media.media_type"},
+      "ids": { "request": "request.request_id", "tmdb": "media.tmdbId", "tvdb": "media.tvdbId", "imdb": "media.imdbId", "media": "media.jellyfinMediaId"}
+    },
+    {
+      "when": { "notification_type": ["MEDIA_APPROVED", "MEDIA_AUTO_APPROVED"], "media.media_type": "movie"},
+      "event": "request.approved",
+      "item": { "title": "subject", "kind": "media.media_type"},
+      "hints": { "media-manager": "=radarr"},
+      "ids": { "request": "request.request_id", "tmdb": "media.tmdbId", "tvdb": "media.tvdbId", "imdb": "media.imdbId", "media": "media.jellyfinMediaId"}
+    },
+    {
+      "when": { "notification_type": ["MEDIA_APPROVED", "MEDIA_AUTO_APPROVED"], "media.media_type": "tv"},
+      "event": "request.approved",
+      "item": { "title": "subject", "kind": "media.media_type"},
+      "hints": { "media-manager": "=sonarr"},
+      "ids": { "request": "request.request_id", "tmdb": "media.tmdbId", "tvdb": "media.tvdbId", "imdb": "media.imdbId", "media": "media.jellyfinMediaId"}
+    },
+    {
+      "when": { "notification_type": "MEDIA_DECLINED"},
+      "event": "request.declined",
+      "item": { "title": "subject", "kind": "media.media_type"},
+      "ids": { "request": "request.request_id", "tmdb": "media.tmdbId", "tvdb": "media.tvdbId", "imdb": "media.imdbId", "media": "media.jellyfinMediaId"}
+    },
+    {
+      "when": { "notification_type": "MEDIA_FAILED"},
+      "event": "request.failed",
+      "item": { "title": "subject", "kind": "media.media_type"},
+      "ids": { "request": "request.request_id", "tmdb": "media.tmdbId", "tvdb": "media.tvdbId", "imdb": "media.imdbId", "media": "media.jellyfinMediaId"}
+    },
+    {
+      "when": { "notification_type": "MEDIA_AVAILABLE"},
+      "event": "media.available",
+      "item": { "title": "subject", "kind": "media.media_type"},
+      "ids": { "request": "request.request_id", "tmdb": "media.tmdbId", "tvdb": "media.tvdbId", "imdb": "media.imdbId", "media": "media.jellyfinMediaId"}
+    }
+  ]
+}

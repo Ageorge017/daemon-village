@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "when": { "event": "job.finished" },
+      "event": "download.completed",
+      "item": { "title": "message", "release": "message" }
+    },
+    {
+      "when": { "event": "job.failed" },
+      "event": "download.failed",
+      "item": { "title": "message", "release": "message" }
+    },
+    { "when": { "title": "SABnzbd", "message": "Test Notification" }, "event": "test" }
+  ]
+}

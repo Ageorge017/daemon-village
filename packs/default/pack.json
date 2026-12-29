@@ -1,0 +1,685 @@
+{
+  "format": 2,
+  "name": "default",
+  "license": "CC0-1.0",
+  "authors": ["Daemon Village contributors"],
+  "plot": [80, 88],
+  "land": {
+    "ground": "land/ground.png",
+    "street": "land/street.png",
+    "lane": "land/lane.png",
+    "river": { "sheet": "land/river.png", "frame": [72, 32], "frames": [0, 1, 2, 3], "fps": 3 },
+    "bridge": "land/bridge.png",
+    "trees": [
+      { "sheet": "land/tree.png", "frame": [24, 32], "frames": [0, 1, 0, 3], "fps": 1 },
+      { "sheet": "land/pine.png", "frame": [24, 32], "frames": [0, 0, 1, 0, 3], "fps": 1 }
+    ]
+  },
+  "homes": {
+    "library": {
+      "picture": "homes/library.png",
+      "lights": "homes/library-lights.png",
+      "work": [40, 70],
+      "sleep": [24, 70],
+      "wander": [18, 69, 46, 3]
+    },
+    "post-office": {
+      "picture": "homes/post-office.png",
+      "lights": "homes/post-office-lights.png",
+      "work": [40, 70],
+      "sleep": [24, 70],
+      "wander": [18, 69, 46, 3],
+      "scenery": [
+        { "sheet": "scenery/smoke.png", "frame": [12, 10], "frames": [1, 2, 3, 4, 5, 6], "fps": 3, "at": [60, 13], "always": true }
+      ]
+    },
+    "cinema": {
+      "picture": "homes/cinema.png",
+      "lights": "homes/cinema-lights.png",
+      "work": [40, 70],
+      "sleep": [24, 70],
+      "wander": [18, 69, 46, 3],
+      "scenery": [
+        { "sheet": "scenery/marquee.png", "frame": [60, 18], "frames": [0, 1, 2], "fps": 3, "at": [10, 24] }
+      ]
+    },
+    "watchtower": {
+      "picture": "homes/watchtower.png",
+      "lights": "homes/watchtower-lights.png",
+      "work": [40, 32],
+      "sleep": [40, 32],
+      "wander": [26, 32, 28, 1],
+      "trees": [[10, 60], [72, 66]]
+    },
+    "scrap-heap": {
+      "picture": "homes/scrap-heap.png",
+      "lights": "homes/scrap-heap-lights.png",
+      "work": [36, 70],
+      "sleep": [36, 70],
+      "wander": [34, 69, 5, 3],
+      "scenery": [
+        { "sheet": "scenery/charging-post.png", "frame": [14, 26], "frames": [0, 1, 2, 3, 4], "fps": 5, "at": [48, 44] }
+      ],
+      "trees": [[9, 44], [72, 48]]
+    },
+    "doorstep": {
+      "picture": "homes/doorstep.png",
+      "lights": "homes/doorstep-lights.png",
+      "work": [36, 70],
+      "sleep": [36, 70],
+      "wander": [34, 69, 5, 3],
+      "scenery": [
+        { "sheet": "scenery/service-bell.png", "frame": [14, 22], "frames": [0, 1, 2, 3, 4], "fps": 5, "at": [48, 48] }
+      ],
+      "trees": [[9, 44], [72, 48]]
+    },
+    "radio-desk": {
+      "picture": "homes/radio-desk.png",
+      "lights": "homes/radio-desk-lights.png",
+      "work": [36, 70],
+      "sleep": [36, 70],
+      "wander": [34, 69, 5, 3],
+      "scenery": [
+        { "sheet": "scenery/antenna.png", "frame": [16, 38], "frames": [0, 1, 2, 3, 4], "fps": 5, "at": [47, 32] }
+      ],
+      "trees": [[9, 44], [72, 48]]
+    },
+    "camp": {
+      "picture": "homes/camp.png",
+      "lights": "homes/camp-lights.png",
+      "work": [36, 70],
+      "sleep": [36, 70],
+      "wander": [34, 69, 5, 3],
+      "scenery": [
+        { "sheet": "scenery/map-board.png", "frame": [14, 26], "frames": [0, 1, 2, 3, 4], "fps": 5, "at": [48, 44] }
+      ],
+      "trees": [[9, 44], [72, 48]]
+    },
+    "crates": {
+      "picture": "homes/crates.png",
+      "lights": "homes/crates-lights.png",
+      "work": [36, 70],
+      "sleep": [36, 70],
+      "wander": [34, 69, 5, 3],
+      "scenery": [
+        { "sheet": "scenery/crate.png", "frame": [14, 24], "frames": [0, 1, 2, 3, 4], "fps": 5, "at": [48, 46] }
+      ],
+      "trees": [[9, 44], [72, 48]]
+    },
+    "fortune-table": {
+      "picture": "homes/fortune-table.png",
+      "lights": "homes/fortune-table-lights.png",
+      "work": [36, 70],
+      "sleep": [36, 70],
+      "wander": [34, 69, 5, 3],
+      "scenery": [
+        { "sheet": "scenery/crystal-ball.png", "frame": [16, 16], "frames": [0, 1, 2, 3, 4], "fps": 5, "at": [47, 42] }
+      ],
+      "trees": [[9, 44], [72, 48]]
+    },
+    "pond": {
+      "picture": "homes/pond.png",
+      "lights": "homes/pond-lights.png",
+      "work": [36, 70],
+      "sleep": [36, 70],
+      "wander": [34, 69, 5, 3],
+      "scenery": [
+        { "sheet": "scenery/ripples.png", "frame": [34, 9], "frames": [0, 1, 2, 3, 4], "fps": 5, "at": [25, 60] }
+      ],
+      "trees": [[9, 44], [72, 48]]
+    },
+    "mole-hills": {
+      "picture": "homes/mole-hills.png",
+      "lights": "homes/mole-hills-lights.png",
+      "work": [36, 70],
+      "sleep": [36, 70],
+      "wander": [34, 69, 5, 3],
+      "scenery": [
+        { "sheet": "scenery/dirt-pile.png", "frame": [14, 22], "frames": [0, 1, 2, 3, 4], "fps": 5, "at": [48, 49] }
+      ],
+      "trees": [[9, 44], [72, 48]]
+    },
+    "gate": {
+      "picture": "homes/gate.png",
+      "lights": "homes/gate-lights.png",
+      "work": [36, 70],
+      "sleep": [36, 70],
+      "wander": [34, 69, 5, 3],
+      "scenery": [
+        { "sheet": "scenery/sentry-box.png", "frame": [14, 26], "frames": [0, 1, 2, 3, 4], "fps": 5, "at": [48, 44] }
+      ],
+      "trees": [[9, 44], [72, 48]]
+    },
+    "signpost": {
+      "picture": "homes/signpost.png",
+      "lights": "homes/signpost-lights.png",
+      "work": [36, 70],
+      "sleep": [36, 70],
+      "wander": [34, 69, 5, 3],
+      "scenery": [
+        { "sheet": "scenery/signs.png", "frame": [15, 28], "frames": [0, 1, 2, 3], "fps": 2, "at": [48, 42] }
+      ],
+      "trees": [[9, 44], [72, 48]]
+    },
+    "clinic": {
+      "picture": "homes/clinic.png",
+      "lights": "homes/clinic-lights.png",
+      "work": [36, 70],
+      "sleep": [36, 70],
+      "wander": [34, 69, 5, 3],
+      "scenery": [
+        { "sheet": "scenery/heart-monitor.png", "frame": [15, 20], "frames": [0, 1, 2, 3, 4], "fps": 5, "at": [47, 50] }
+      ],
+      "trees": [[9, 44], [72, 48]]
+    },
+    "medicine-cart": {
+      "picture": "homes/medicine-cart.png",
+      "lights": "homes/medicine-cart-lights.png",
+      "work": [36, 70],
+      "sleep": [36, 70],
+      "wander": [34, 69, 5, 3],
+      "scenery": [
+        { "sheet": "scenery/potions.png", "frame": [14, 26], "frames": [0, 1, 2, 3, 4], "fps": 5, "at": [48, 44] }
+      ],
+      "trees": [[9, 44], [72, 48]]
+    },
+    "cottage": {
+      "picture": "homes/cottage.png",
+      "lights": "homes/cottage-lights.png",
+      "work": [36, 70],
+      "sleep": [44, 70],
+      "wander": [20, 69, 34, 3],
+      "scenery": [
+        { "sheet": "scenery/smoke.png", "frame": [12, 10], "frames": [0, 1, 2, 3, 4, 5, 6], "fps": 4, "at": [51, 14] }
+      ]
+    },
+    "cottage-blue": {
+      "picture": "homes/cottage-blue.png",
+      "lights": "homes/cottage-blue-lights.png",
+      "work": [36, 70],
+      "sleep": [44, 70],
+      "wander": [20, 69, 34, 3],
+      "scenery": [
+        { "sheet": "scenery/smoke.png", "frame": [12, 10], "frames": [0, 1, 2, 3, 4, 5, 6], "fps": 4, "at": [51, 14] }
+      ]
+    },
+    "cottage-green": {
+      "picture": "homes/cottage-green.png",
+      "lights": "homes/cottage-green-lights.png",
+      "work": [36, 70],
+      "sleep": [44, 70],
+      "wander": [20, 69, 34, 3],
+      "scenery": [
+        { "sheet": "scenery/smoke.png", "frame": [12, 10], "frames": [0, 1, 2, 3, 4, 5, 6], "fps": 4, "at": [51, 14] }
+      ]
+    }
+  },
+  "genericCharacters": ["farmer", "weaver", "elder"],
+  "characters": {
+    "puppy": {
+      "title": "Courier Puppy",
+      "sheet": "characters/puppy.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "post-office",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} dropped the mail and keeled over!"],
+        "sick": ["{title} has a warm nose and won't fetch."],
+        "heavy": ["{title} is dragging a sack of parcels twice its size."],
+        "asleep": ["{title} curled up on the mailbags."],
+        "woke": ["{title} is up, tail wagging, letters ready."]
+      }
+    },
+    "projectionist": {
+      "title": "Projectionist",
+      "sheet": "characters/projectionist.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "cinema",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} got tangled in film and passed out!"],
+        "sick": ["{title} is queasy. The picture keeps flickering."],
+        "heavy": ["{title} is staggering under a stack of film reels."],
+        "asleep": ["{title} dimmed the lights and nodded off."],
+        "woke": ["{title} is back in the booth. On with the show!"]
+      }
+    },
+    "owl": {
+      "title": "Watch Owl",
+      "sheet": "characters/owl.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "watchtower",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} lost its glasses and fainted."],
+        "sick": ["{title} is seeing double from the tower."],
+        "heavy": ["{title} can hardly perch under all that luggage."],
+        "asleep": ["{title} tucked its head under a wing."],
+        "woke": ["{title} opened one eye, then the other."]
+      }
+    },
+    "robot": {
+      "title": "Sleepy Robot",
+      "sheet": "characters/robot.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "scrap-heap",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} blew a fuse and toppled over!"],
+        "sick": ["{title} is leaking oil and beeping sadly."],
+        "heavy": ["{title} creaks under a mountain of scrap."],
+        "asleep": ["{title} powered down with a gentle beep."],
+        "woke": ["{title} whirred to life. Time to sort!"]
+      }
+    },
+    "butler": {
+      "title": "Butler",
+      "sheet": "characters/butler.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "doorstep",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} dropped the silver tray and swooned!"],
+        "sick": ["{title} regrets to report feeling unwell."],
+        "heavy": ["{title} insists the forty suitcases are no trouble."],
+        "asleep": ["{title} has retired for the evening."],
+        "woke": ["{title} is at your service once more."]
+      }
+    },
+    "radio-operator": {
+      "title": "Radio Operator",
+      "sheet": "characters/radio-operator.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "radio-desk",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} went off the air with a thud!"],
+        "sick": ["{title} hears nothing but static."],
+        "heavy": ["{title} is hauling every episode ever made."],
+        "asleep": ["{title} signed off for the night."],
+        "woke": ["{title} is back on the air."]
+      }
+    },
+    "librarian": {
+      "title": "Librarian",
+      "sheet": "characters/librarian.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "library",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 4 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} was buried under a falling shelf!"],
+        "sick": ["{title} sneezed and lost the page."],
+        "heavy": ["{title} is balancing a tower of books."],
+        "asleep": ["{title} dozed off between the shelves."],
+        "woke": ["{title} straightened the glasses and opened the doors."]
+      }
+    },
+    "scout": {
+      "title": "Film Scout",
+      "sheet": "characters/scout.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "camp",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} walked off a cliff looking for a film!"],
+        "sick": ["{title} caught a chill on location."],
+        "heavy": ["{title} is lugging far too many film cans."],
+        "asleep": ["{title} pulled the hat down and dozed off."],
+        "woke": ["{title} picked up the spyglass and set out."]
+      }
+    },
+    "cat": {
+      "title": "Prowling Cat",
+      "sheet": "characters/cat.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "crates",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} fell off the fence. Eight lives left!"],
+        "sick": ["{title} is coughing up a hairball."],
+        "heavy": ["{title} caught more than it can carry."],
+        "asleep": ["{title} found a warm spot and fell asleep."],
+        "woke": ["{title} stretched and slunk off to prowl."]
+      }
+    },
+    "fortune-teller": {
+      "title": "Fortune Teller",
+      "sheet": "characters/fortune-teller.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "fortune-table",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} did not see that coming, and fainted!"],
+        "sick": ["{title} sees a dark cloud in the crystal ball."],
+        "heavy": ["{title} is weighed down by everyone's wishes."],
+        "asleep": ["{title} drifted off to read the dreams."],
+        "woke": ["{title} foresaw waking up, and did."]
+      }
+    },
+    "mosquito": {
+      "title": "Mosquito Messenger",
+      "sheet": "characters/mosquito.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "pond",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} flew into a lantern. Bzzt!"],
+        "sick": ["{title} is flying in crooked circles."],
+        "heavy": ["{title} is carrying more notes than its wings allow."],
+        "asleep": ["{title} landed and folded its wings."],
+        "woke": ["{title} is buzzing about with messages again."]
+      }
+    },
+    "mole": {
+      "title": "Tunnel Warden",
+      "sheet": "characters/mole.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "mole-hills",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title}'s tunnel caved in!"],
+        "sick": ["{title} came up muddy and miserable."],
+        "heavy": ["{title} is shovelling more dirt than it can move."],
+        "asleep": ["{title} plugged the tunnel and went to sleep."],
+        "woke": ["{title} popped up and started digging."]
+      }
+    },
+    "gate-guard": {
+      "title": "Gate Guard",
+      "sheet": "characters/gate-guard.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "gate",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} fell at the gate. The way is unguarded!"],
+        "sick": ["{title} is leaning on the shield, looking pale."],
+        "heavy": ["{title} is wearing three suits of armour at once."],
+        "asleep": ["{title} closed the gate and went off duty."],
+        "woke": ["{title} took up the shield and opened the gate."]
+      }
+    },
+    "painter": {
+      "title": "Signpost Painter",
+      "sheet": "characters/painter.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "signpost",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} fell off the ladder!"],
+        "sick": ["{title} breathed in too much paint."],
+        "heavy": ["{title} is balancing far too many paint pots."],
+        "asleep": ["{title} put the brushes down for a nap."],
+        "woke": ["{title} is back to touching up the signpost."]
+      }
+    },
+    "doctor": {
+      "title": "Village Doctor",
+      "sheet": "characters/doctor.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "clinic",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} has fainted! Is there a doctor in the village?"],
+        "sick": ["{title} has caught what the patients had."],
+        "heavy": ["{title} is buried under patient notes."],
+        "asleep": ["{title} closed the clinic for now."],
+        "woke": ["{title} is seeing patients again."]
+      }
+    },
+    "assistant": {
+      "title": "Doctor's Assistant",
+      "sheet": "characters/assistant.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "medicine-cart",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      },
+      "phrases": {
+        "fainting": ["{title} collapsed on the rounds!"],
+        "sick": ["{title} is running a temperature."],
+        "heavy": ["{title} is carrying the entire medicine cabinet."],
+        "asleep": ["{title} hung up the cap and rested."],
+        "woke": ["{title} is back to checking pulses."]
+      }
+    },
+    "farmer": {
+      "title": "Farmer",
+      "sheet": "characters/farmer.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "cottage",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      }
+    },
+    "weaver": {
+      "title": "Weaver",
+      "sheet": "characters/weaver.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "cottage-blue",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      }
+    },
+    "elder": {
+      "title": "Village Elder",
+      "sheet": "characters/elder.png",
+      "frame": [24, 24],
+      "anchor": [12, 23],
+      "defaultHome": "cottage-green",
+      "animations": {
+        "idle": { "frames": [0, 0, 1, 1, 0, 2, 1, 1, 0, 0, 1, 1], "fps": 3 },
+        "walk": { "frames": [3, 0, 4, 0], "fps": 8 },
+        "busy": { "frames": [5, 6, 7, 8], "fps": 6 },
+        "heavy": { "frames": [0, 1], "fps": 2 },
+        "asleep": { "frames": [9, 10], "fps": 1 },
+        "dizzy": { "frames": [12, 11, 13, 11], "fps": 5 },
+        "sick": { "frames": [15, 16], "fps": 1 },
+        "fainting": { "frames": [11, 12, 14], "fps": 4, "loop": false }
+      }
+    }
+  },
+  "landmarks": {
+    "town-hall": {
+      "sheet": "landmarks/town-hall.png",
+      "lights": "landmarks/town-hall-lights.png",
+      "states": {
+        "normal": { "frames": [0], "fps": 1 },
+        "critical": { "frames": [1], "fps": 1 },
+        "unknown": { "frames": [1], "fps": 1 }
+      }
+    },
+    "lighthouse": {
+      "sheet": "landmarks/lighthouse.png",
+      "lights": "landmarks/lighthouse-lights.png",
+      "states": {
+        "normal": { "frames": [0], "fps": 1 },
+        "critical": { "frames": [1], "fps": 1 },
+        "unknown": { "frames": [1], "fps": 1 }
+      }
+    },
+    "warehouse": {
+      "sheet": "landmarks/warehouse.png",
+      "lights": "landmarks/warehouse-lights.png",
+      "states": {
+        "normal": { "frames": [0], "fps": 1 },
+        "critical": { "frames": [0], "fps": 1 },
+        "unknown": { "frames": [1], "fps": 1 }
+      },
+      "fill": { "sheet": "landmarks/crates.png", "frame": [48, 31], "at": [10, 37] }
+    }
+  }
+}

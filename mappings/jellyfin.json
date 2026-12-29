@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "when": { "NotificationType": "ItemAdded", "ItemType": ["Movie", "Episode"] },
+      "event": "media.available",
+      "item": { "title": ["{SeriesName} S{SeasonNumber:2}E{EpisodeNumber:2}", "Name"], "series": "SeriesName", "kind": "ItemType"},
+      "ids": { "tmdb": "Provider_tmdb", "tvdb": "Provider_tvdb", "imdb": "Provider_imdb", "media": "ItemId"}
+    },
+    {
+      "when": { "NotificationType": "PlaybackStart", "ItemType": ["Movie", "Episode"] },
+      "event": "playback.started",
+      "item": { "title": ["{SeriesName} S{SeasonNumber:2}E{EpisodeNumber:2}", "Name"], "series": "SeriesName", "kind": "ItemType"},
+      "ids": { "tmdb": "Provider_tmdb", "tvdb": "Provider_tvdb", "imdb": "Provider_imdb", "media": "ItemId"}
+    },
+    {
+      "when": { "NotificationType": "PlaybackStop", "ItemType": ["Movie", "Episode"] },
+      "event": "playback.stopped",
+      "item": { "title": ["{SeriesName} S{SeasonNumber:2}E{EpisodeNumber:2}", "Name"], "series": "SeriesName", "kind": "ItemType"},
+      "ids": { "tmdb": "Provider_tmdb", "tvdb": "Provider_tvdb", "imdb": "Provider_imdb", "media": "ItemId"}
+    }
+  ]
+}

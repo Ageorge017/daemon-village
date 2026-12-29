@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "rules": [
+    { "when": { "eventType": "Test" }, "event": "test" },
+    {
+      "when": { "eventType": "Grab" },
+      "event": "download.grabbed",
+      "item": { "title": "movie.title", "kind": "=movie", "bytes": "release.size", "release": "release.releaseTitle" },
+      "hints": { "downloader": ["downloadClient", "downloadClientType"] },
+      "ids": { "download": "downloadId", "tmdb": "movie.tmdbId", "imdb": "movie.imdbId" }
+    },
+    {
+      "when": { "eventType": "Download" },
+      "event": "import.completed",
+      "item": { "title": "movie.title", "kind": "=movie", "bytes": "movieFile.size", "release": "release.releaseTitle" },
+      "hints": { "downloader": ["downloadClient", "downloadClientType"] },
+      "ids": { "download": "downloadId", "tmdb": "movie.tmdbId", "imdb": "movie.imdbId" }
+    },
+    {
+      "when": { "eventType": "ManualInteractionRequired" },
+      "event": "import.failed",
+      "item": { "title": "movie.title", "kind": "=movie", "bytes": "downloadInfo.size", "release": "release.releaseTitle" },
+      "hints": { "downloader": ["downloadClient", "downloadClientType"] },
+      "ids": { "download": "downloadId", "tmdb": "movie.tmdbId", "imdb": "movie.imdbId" }
+    }
+  ]
+}

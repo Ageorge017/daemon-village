@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "rules": [
+    {
+      "when": { "eventType": "Test"},
+      "event": "test"
+    },
+    {
+      "when": { "eventType": "Grab"},
+      "event": "download.grabbed",
+      "item": { "title": ["{series.title} S{episodes.0.seasonNumber:2}E{episodes.0.episodeNumber:2}", "series.title"], "series": "series.title", "kind": "=episode", "count": "episodes.#", "bytes": "release.size", "release": "release.releaseTitle"},
+      "hints": { "downloader": ["downloadClient", "downloadClientType"] },
+      "ids": { "download": "downloadId", "tvdb": "series.tvdbId", "tmdb": "series.tmdbId", "imdb": "series.imdbId"}
+    },
+    {
+      "when": { "eventType": "Download"},
+      "event": "import.completed",
+      "item": { "title": ["{series.title} S{episodes.0.seasonNumber:2}E{episodes.0.episodeNumber:2}", "series.title"], "series": "series.title", "kind": "=episode", "count": "episodes.#", "bytes": ["episodeFile.size", "release.size"], "release": "release.releaseTitle"},
+      "hints": { "downloader": ["downloadClient", "downloadClientType"] },
+      "ids": { "download": "downloadId", "tvdb": "series.tvdbId", "tmdb": "series.tmdbId", "imdb": "series.imdbId"}
+    },
+    {
+      "when": { "eventType": "ManualInteractionRequired"},
+      "event": "import.failed",
+      "item": { "title": ["{series.title} S{episodes.0.seasonNumber:2}E{episodes.0.episodeNumber:2}", "series.title"], "series": "series.title", "kind": "=episode", "count": "episodes.#", "bytes": "downloadInfo.size", "release": "release.releaseTitle"},
+      "hints": { "downloader": ["downloadClient", "downloadClientType"] },
+      "ids": { "download": "downloadId", "tvdb": "series.tvdbId", "tmdb": "series.tmdbId", "imdb": "series.imdbId"}
+    }
+  ]
+}

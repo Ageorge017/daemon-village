@@ -1,0 +1,19 @@
+name: I tried it
+description: Tell how it went on your hardware or with your app
+labels: [tried]
+body:
+  - type: markdown
+    attributes:
+      value: "**Do not paste tokens, passwords or your `.env`.** Look through logs first."
+  - type: textarea
+    id: setup
+    attributes:
+      label: What did you try it on?
+      description: Machine, browser or display, app and versions
+    validations: { required: true }
+  - type: textarea
+    id: how
+    attributes:
+      label: How did it go?
+      description: What worked, what did not, and what was confusing
+    validations: { required: true }

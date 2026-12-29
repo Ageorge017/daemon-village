@@ -1,0 +1,58 @@
+# Reads Docker directly, for people without Beszel. docs/docker.md explains it.
+#
+#   cp compose.docker.example.yaml compose.yaml
+#   echo "DOCKER_GID=$(stat -c %g /var/run/docker.sock)" >> .env
+#   docker compose up -d
+services:
+  daemon-village:
+    image: ghcr.io/ageorge017/daemon-village:latest
+    # To build it yourself from a copy of the project, use this instead:
+    # build: .
+    container_name: daemon-village # the proxy lets only this name in
+    command: ["--adapter", "docker"]
+    # With a village.json, use this command and the volume below instead:
+    # command: ["--adapter", "docker", "--config", "/config/village.json"]
+    environment:
+      DAEMONVILLAGE_DOCKER_HOST: tcp://docker-proxy:2375
+      DAEMONVILLAGE_DOCKER_NAME: My server # the name on the village sign
+    volumes:
+      # - ./village.json:/config/village.json:ro
+      - village-data:/data # keeps the quest log and who lives where
+      # - /mnt/nas:/nas:ro # to measure a NAS yourself: docs/landmarks.md
+    ports:
+      # There is no login. Use 127.0.0.1:8390:8390 behind a proxy.
+      - "8390:8390"
+    networks: [default, docker-proxy]
+    depends_on: [docker-proxy]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+
+  # The only container that touches the Docker socket. It has no ports, and
+  # denies everything that is not listed: all writes, exec, images, volumes and
+  # networks included.
+  docker-proxy:
+    image: wollomatic/socket-proxy:1.14.0
+    user: "65534:${DOCKER_GID:?add DOCKER_GID to .env, see the top of this file}"
+    command:
+      - "-listenip=0.0.0.0" # inside its private network only
+      - "-allowfrom=daemon-village"
+      - "-allowGET=/containers/(json|[0-9a-f]{64}/(json|stats))"
+      - "-watchdoginterval=60"
+      - "-stoponwatchdog"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    networks: [docker-proxy]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 64M
+    restart: unless-stopped
+
+networks:
+  docker-proxy:
+    internal: true # no way in or out, except between these two
+
+volumes:
+  village-data:

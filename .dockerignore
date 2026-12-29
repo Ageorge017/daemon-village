@@ -1,0 +1,10 @@
+.git
+.env
+village.json
+compose.yaml
+bin
+data
+web/node_modules
+web/dist/*
+!web/dist/.gitkeep
+e2e

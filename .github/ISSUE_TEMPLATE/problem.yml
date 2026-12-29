@@ -1,0 +1,25 @@
+name: Something is wrong
+description: A villager, the page or the program does not do what it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Do not paste tokens, passwords or your `.env`.** Look through logs first."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: A screenshot helps. Cover names you want to keep private.
+    validations: { required: true }
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: Version (--version), Beszel or Docker, their versions, processor, and browser
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: The last lines of "docker compose logs daemon-village"
+    validations: { required: false }

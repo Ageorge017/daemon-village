@@ -1,0 +1,27 @@
+{
+  "format": 2,
+  "name": "My first pack",
+  "license": "CC0-1.0",
+  "plot": [48, 64],
+  "land": { "ground": "grass.png" },
+  "homes": {
+    "house": { "picture": "house.png", "work": [24, 52], "sleep": [14, 52], "wander": [10, 48, 28, 8] }
+  },
+  "genericCharacters": ["blob"],
+  "characters": {
+    "blob": {
+      "title": "Blob",
+      "sheet": "blob.png",
+      "frame": [16, 16],
+      "anchor": [8, 15],
+      "defaultHome": "house",
+      "animations": {
+        "idle": { "frames": [0, 0, 0, 1], "fps": 2 },
+        "busy": { "frames": [0, 1], "fps": 6 },
+        "asleep": { "frames": [2], "fps": 1 },
+        "fainting": { "frames": [1, 3], "fps": 4, "loop": false }
+      },
+      "phrases": { "fainting": ["{title} went splat."] }
+    }
+  }
+}

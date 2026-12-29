@@ -1,0 +1,10 @@
+body { margin: 16px; background: #1c1830; color: #f8f4e8; font: bold 14px monospace; }
+table { border-collapse: collapse; margin-top: 12px; }
+th, td { padding: 3px; text-align: center; }
+th:first-child { text-align: left; }
+small { display: block; color: #a0a8d0; font-weight: normal; }
+canvas { display: block; image-rendering: -moz-crisp-edges; image-rendering: pixelated; }
+.far canvas { filter: blur(3px); }
+.homes { display: flex; flex-wrap: wrap; }
+figure { margin: 12px 12px 0 0; }
+figcaption { margin-top: 4px; }
